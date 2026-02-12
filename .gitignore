@@ -1,0 +1,25 @@
+# Frontend
+frontend-new/node_modules/
+frontend-new/dist/
+frontend-new/.vite/
+frontend-new/.cache/
+frontend-new/.DS_Store
+frontend-new/*.log
+
+# Backend Python
+backend/.venv/
+backend/__pycache__/
+backend/*.pyc
+backend/.pytest_cache/
+
+# Common
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+
+# Build artifacts
+**/build/
+**/coverage/
+**/.cache/
